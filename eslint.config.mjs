@@ -30,7 +30,7 @@ const noAppImports = [
   },
 ];
 
-/** The engine is pure: no UI frameworks, no I/O, no other workspace packages except schema. */
+/** The engine is pure: no UI frameworks, no lodash, no workspace packages except schema. */
 const enginePurity = [
   {
     regex: '^(react|react-dom|next)(/|$)',
@@ -41,10 +41,16 @@ const enginePurity = [
     message: 'packages/engine may import only @arcane/schema among workspace packages.',
   },
   {
-    regex: '^(node:)?(fs|fs/promises|path|http|https|net|child_process|os|process|worker_threads)$',
-    message: 'packages/engine does no I/O (Section 6.5).',
+    regex: '^lodash([-.]|/|$)',
+    message: 'packages/engine does not use lodash (.claude/rules/engine.md).',
   },
 ];
+
+/** The engine does no I/O. Engine tests are exempt so they can read the repo. */
+const engineNoIo = {
+  regex: '^(node:)?(fs|fs/promises|path|http|https|net|child_process|os|process|worker_threads)$',
+  message: 'packages/engine does no I/O (Section 6.5).',
+};
 
 export default tseslint.config(
   {
@@ -93,7 +99,7 @@ export default tseslint.config(
     rules: {
       'no-restricted-imports': [
         'error',
-        { patterns: [noDeepImports, ...noAppImports, ...enginePurity] },
+        { patterns: [noDeepImports, ...noAppImports, ...enginePurity, engineNoIo] },
       ],
       'no-restricted-properties': [
         'error',
@@ -112,7 +118,7 @@ export default tseslint.config(
     rules: {
       'no-restricted-imports': [
         'error',
-        { patterns: [noDeepImports, ...noAppImports, ...enginePurity.slice(0, 2)] },
+        { patterns: [noDeepImports, ...noAppImports, ...enginePurity] },
       ],
     },
   },
