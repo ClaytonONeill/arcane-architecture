@@ -1,0 +1,16 @@
+# TEMPORARY diagnostic (WP-01): checks whether GitHub-hosted runners start at all
+# for this account. Remove before merging PR #1.
+name: Hello runner check
+
+on:
+  push:
+    branches: [wp/01-repo-scaffold]
+
+permissions: {}
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo "hello from $RUNNER_NAME ($RUNNER_OS)"
