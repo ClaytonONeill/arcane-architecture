@@ -134,7 +134,10 @@ export default tseslint.config(
   {
     files: ['apps/web/**/*.{ts,tsx,js,mjs}'],
     plugins: { '@next/next': nextPlugin },
-    rules: { ...nextPlugin.configs['core-web-vitals'].rules },
-    settings: { next: { rootDir: 'apps/web/' } },
+    rules: {
+      ...nextPlugin.configs['core-web-vitals'].rules,
+      // App Router only: this rule targets pages/ and warns when there is none.
+      '@next/next/no-html-link-for-pages': 'off',
+    },
   },
 );
