@@ -1,0 +1,15 @@
+node_modules
+dist
+.next
+coverage
+storybook-static
+.turbo
+pnpm-lock.yaml
+*.pdf
+# Owner-authored docs and agent kit: formatted by hand, not by Prettier.
+docs/design.md
+CLAUDE.md
+SETUP.md
+.claude
+.github/pull_request_template.md
+.mcp.json
