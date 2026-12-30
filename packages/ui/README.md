@@ -11,9 +11,9 @@ They use Radix primitives for behavior and accessibility, and Storybook document
 
 ## Scripts
 
-| Command | What it does |
-| --- | --- |
-| `pnpm --filter @arcane/ui build` | Compile `src/` to `dist/` with `tsc` |
-| `pnpm --filter @arcane/ui test` | Run Vitest |
-| `pnpm --filter @arcane/ui typecheck` | Type-check including tests |
-| `pnpm --filter @arcane/ui lint` | ESLint |
+| Command                              | What it does                         |
+| ------------------------------------ | ------------------------------------ |
+| `pnpm --filter @arcane/ui build`     | Compile `src/` to `dist/` with `tsc` |
+| `pnpm --filter @arcane/ui test`      | Run Vitest                           |
+| `pnpm --filter @arcane/ui typecheck` | Type-check including tests           |
+| `pnpm --filter @arcane/ui lint`      | ESLint                               |

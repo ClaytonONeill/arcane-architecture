@@ -11,9 +11,9 @@ Every other package depends on this one. See `docs/design.md` Section 5 and ADR 
 
 ## Scripts
 
-| Command | What it does |
-| --- | --- |
-| `pnpm --filter @arcane/schema build` | Compile `src/` to `dist/` with `tsc` |
-| `pnpm --filter @arcane/schema test` | Run Vitest |
-| `pnpm --filter @arcane/schema typecheck` | Type-check including tests |
-| `pnpm --filter @arcane/schema lint` | ESLint |
+| Command                                  | What it does                         |
+| ---------------------------------------- | ------------------------------------ |
+| `pnpm --filter @arcane/schema build`     | Compile `src/` to `dist/` with `tsc` |
+| `pnpm --filter @arcane/schema test`      | Run Vitest                           |
+| `pnpm --filter @arcane/schema typecheck` | Type-check including tests           |
+| `pnpm --filter @arcane/schema lint`      | ESLint                               |

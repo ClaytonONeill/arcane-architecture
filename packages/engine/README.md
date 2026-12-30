@@ -16,9 +16,9 @@ the test lints sample code as if it lived in this package and expects the forbid
 
 ## Scripts
 
-| Command | What it does |
-| --- | --- |
-| `pnpm --filter @arcane/engine build` | Compile `src/` to `dist/` with `tsc` |
-| `pnpm --filter @arcane/engine test` | Run Vitest, including the boundary test |
-| `pnpm --filter @arcane/engine typecheck` | Type-check including tests |
-| `pnpm --filter @arcane/engine lint` | ESLint |
+| Command                                  | What it does                            |
+| ---------------------------------------- | --------------------------------------- |
+| `pnpm --filter @arcane/engine build`     | Compile `src/` to `dist/` with `tsc`    |
+| `pnpm --filter @arcane/engine test`      | Run Vitest, including the boundary test |
+| `pnpm --filter @arcane/engine typecheck` | Type-check including tests              |
+| `pnpm --filter @arcane/engine lint`      | ESLint                                  |

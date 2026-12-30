@@ -11,9 +11,9 @@ It also reports question coverage and renders question-generation prompts. See `
 
 ## Scripts
 
-| Command | What it does |
-| --- | --- |
-| `pnpm --filter @arcane/content-build build` | Compile `src/` to `dist/` with `tsc` |
-| `pnpm --filter @arcane/content-build test` | Run Vitest |
-| `pnpm --filter @arcane/content-build typecheck` | Type-check including tests |
-| `pnpm --filter @arcane/content-build lint` | ESLint |
+| Command                                         | What it does                         |
+| ----------------------------------------------- | ------------------------------------ |
+| `pnpm --filter @arcane/content-build build`     | Compile `src/` to `dist/` with `tsc` |
+| `pnpm --filter @arcane/content-build test`      | Run Vitest                           |
+| `pnpm --filter @arcane/content-build typecheck` | Type-check including tests           |
+| `pnpm --filter @arcane/content-build lint`      | ESLint                               |
