@@ -1013,6 +1013,7 @@ Before any work package (WP-xx), read the sections it names plus Sections 2, 3 a
 - Commit small, working steps; every commit should build.
 - Before opening a PR: `git pull --rebase origin main`, then the full check command above.
 - Open the PR with `gh pr create` using `.github/pull_request_template.md`. Draft until CI is green.
+- No AI attribution anywhere that reaches the remote: no `Co-Authored-By: Claude` trailers, no "Generated with Claude Code" footers, no attribution in PRs, READMEs, docs or comments. Remove any you find in editable text. Never rewrite pushed history to do it.
 
 ## Stop and ask the owner when
 - A task needs changing a decision in docs/design.md Section 2 or an ADR.
